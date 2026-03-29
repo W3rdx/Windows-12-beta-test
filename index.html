@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Windows 12 Test Build</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="desktop">
+        
+        <div class="window" id="window1" style="top: 100px; left: 100px;">
+            <div class="window-header" id="window1header">
+                <span class="window-title">Мой компьютер</span>
+                <div class="window-controls">
+                    <button class="control-btn minimize">_</button>
+                    <button class="control-btn close">X</button>
+                </div>
+            </div>
+            <div class="window-content">
+                <p>Добро пожаловать в Windows 12!</p>
+                <p>Это тестовая сборка.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="start-menu" id="startMenu">
+        <div class="start-header">Закрепленные</div>
+        <div class="start-apps">
+            <div class="app-icon">🌐 Браузер</div>
+            <div class="app-icon">📁 Проводник</div>
+            <div class="app-icon">📝 Блокнот</div>
+            <div class="app-icon">🔢 Калькулятор</div>
+        </div>
+    </div>
+
+    <div class="taskbar">
+        <div class="taskbar-container">
+            <button class="start-button" id="startBtn">🪟</button>
+            <div class="taskbar-icons">
+                <div class="task-icon">🔍</div>
+                <div class="task-icon">📁</div>
+                <div class="task-icon">🌐</div>
+            </div>
+            <div class="taskbar-time">12:00<br>29.03.2026</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
